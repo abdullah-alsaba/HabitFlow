@@ -76,4 +76,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-Built with consistency by **[Your Name]**.
+Built with consistency by **Abdullah**.
