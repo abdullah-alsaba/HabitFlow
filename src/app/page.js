@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import DashboardStats from "@/components/DashboardStats";
 
 export default function Home() {
   return (
@@ -21,9 +22,7 @@ export default function Home() {
 
         {/* Section 2: Dashboard Stats (Summary cards & progress bar) */}
         <section aria-label="Dashboard statistics" className="mb-8">
-          <div className="rounded-2xl border border-dashed border-[var(--border-dashed)] bg-[var(--bg-surface)]/60 p-6 text-center text-sm text-[var(--text-muted)]">
-            Dashboard Stats section — coming in Section 2
-          </div>
+          <DashboardStats completedCount={3} totalCount={5} currentStreak={5} />
         </section>
 
         {/* Main Responsive Grid:
