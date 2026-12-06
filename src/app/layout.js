@@ -27,8 +27,8 @@ export const metadata = {
     "HabitFlow",
     "goal tracking",
   ],
-  authors: [{ name: "Your Name" }],
-  creator: "Your Name",
+  authors: [{ name: "Abdullah" }],
+  creator: "Abdullah",
   openGraph: {
     title: "HabitFlow — Build Better Habits Every Day",
     description:
