@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import DashboardStats from "@/components/DashboardStats";
+import HabitForm from "@/components/HabitForm";
 
 export default function Home() {
   return (
@@ -34,9 +35,7 @@ export default function Home() {
             aria-label="Create new habit"
             className="order-1 lg:order-none lg:col-start-2 lg:row-start-1"
           >
-            <div className="rounded-2xl border border-dashed border-[var(--border-dashed)] bg-[var(--bg-surface)]/60 p-6 text-center text-sm text-[var(--text-muted)]">
-              Create New Habit form — coming in Section 3
-            </div>
+            <HabitForm />
           </section>
 
           {/* Section 4: Habit List & Filters */}
