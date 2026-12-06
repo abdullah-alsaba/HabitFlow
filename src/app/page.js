@@ -1,6 +1,15 @@
 import Navbar from "@/components/Navbar";
 import DashboardStats from "@/components/DashboardStats";
 import HabitForm from "@/components/HabitForm";
+import HabitList from "@/components/HabitList";
+
+const DEMO_HABITS = [
+  { id: "demo-1", name: "Drink 2L Water", completed: true, streak: 12 },
+  { id: "demo-2", name: "Read 10 Pages", completed: false, streak: 7 },
+  { id: "demo-3", name: "Morning Walk 20m", completed: false, streak: 5 },
+  { id: "demo-4", name: "Journal 3 Gratitudes", completed: true, streak: 9 },
+  { id: "demo-5", name: "Stretch 10 Mins", completed: true, streak: 4 },
+];
 
 export default function Home() {
   return (
@@ -43,9 +52,7 @@ export default function Home() {
             aria-label="Your habits"
             className="order-2 lg:order-none lg:col-start-1 lg:row-start-1"
           >
-            <div className="rounded-2xl border border-dashed border-[var(--border-dashed)] bg-[var(--bg-surface)]/60 p-6 text-center text-sm text-[var(--text-muted)]">
-              Habit List &amp; Cards — coming in Section 4
-            </div>
+            <HabitList habits={DEMO_HABITS} />
           </section>
         </div>
       </main>
