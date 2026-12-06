@@ -53,11 +53,6 @@ export const metadata = {
       "Track your daily habits, build streaks, and achieve your goals with HabitFlow.",
     images: ["/og-image.png"],
   },
-  icons: {
-    icon: "/icon.svg",
-    shortcut: "/favicon.ico",
-    apple: "/apple-icon.png",
-  },
   robots: {
     index: true,
     follow: true,
