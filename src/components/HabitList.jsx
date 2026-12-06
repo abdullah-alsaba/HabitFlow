@@ -82,7 +82,7 @@ export default function HabitList({
           ))}
         </ul>
       ) : (
-        <EmptyState activeFilter={activeFilter} />
+        <EmptyState activeFilter={habits.length === 0 ? "all" : activeFilter} />
       )}
     </div>
   );
